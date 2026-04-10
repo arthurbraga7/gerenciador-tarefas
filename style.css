@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #7C3AED, #f472b6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    padding: 20px;
+}
+
+.main-container {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    max-width: 1100px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #ffffff;
+    padding: 32px 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    color: #1f1f1f;
+    flex: 1;
+    min-width: 320px;
+}
+
+/* Card Adicionar */
+.adicionar-card h2 {
+    color: #4c1d95;
+    margin-bottom: 22px;
+    text-align: center;
+    font-size: 1.7rem;
+}
+
+.input-area {
+    display: flex;
+    gap: 12px;
+}
+
+#item1 {
+    flex: 1;
+    padding: 15px 16px;
+    font-size: 1.05rem;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    outline: none;
+}
+
+#item1:focus {
+    border-color: #7C3AED;
+    box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+}
+
+#btnAdicionar {
+    padding: 15px 32px;
+    background: #7C3AED;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#btnAdicionar:hover { background: #6d28d9; }
+
+/* Card Lista */
+.header-lista {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.lista-card h2 {
+    color: #4c1d95;
+    font-size: 1.7rem;
+}
+
+.btn-limpar {
+    padding: 8px 16px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.btn-limpar:hover { background: #dc2626; }
+
+#quantidade {
+    text-align: center;
+    font-weight: 600;
+    color: #4c1d95;
+    margin-bottom: 20px;
+}
+
+.lista-tarefas {
+    min-height: 200px;
+}
+
+.tarefa-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    padding: 14px 16px;
+    margin: 10px 0;
+    border-radius: 12px;
+    border-left: 5px solid #7C3AED;
+    gap: 10px;
+}
+
+.tarefa-item span {
+    flex: 1;
+    word-break: break-word;
+}
+
+.btn-editar, .btn-remover {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-editar {
+    background: #eab308;
+    color: #1f1f1f;
+}
+
+.btn-editar:hover { background: #ca8a04; }
+
+.btn-remover {
+    background: #ef4444;
+    color: white;
+}
+
+.btn-remover:hover { background: #dc2626; }
+
+.sem-tarefas {
+    text-align: center;
+    color: #6b7280;
+    font-style: italic;
+    padding: 50px 20px;
+}
+
+.mensagem {
+    min-height: 28px;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 10px;
+}

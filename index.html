@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        
+        <!--  Adicionar -->
+        <div class="card adicionar-card">
+            <h2> Adicionar Nova Tarefa</h2>
+            <div class="input-area">
+                <input type="text" id="item1" placeholder="Digite sua tarefa aqui...">
+                <button id="btnAdicionar">Adicionar</button>
+            </div>
+            <p id="mensagem" class="mensagem"></p>
+        </div>
+
+        <!--  Minhas Tarefas -->
+        <div class="card lista-card">
+            <div class="header-lista">
+                <h2> Minhas Tarefas</h2>
+                <button id="btnLimpar" class="btn-limpar">Limpar Lista</button>
+            </div>
+            
+            <p id="quantidade" class="quantidade"></p>
+            <div id="lista" class="lista-tarefas"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
